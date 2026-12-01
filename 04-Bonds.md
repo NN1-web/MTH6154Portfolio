@@ -1,4 +1,4 @@
-<img width="81" height="25" alt="image" src="https://github.com/user-attachments/assets/3de2bfce-c4a8-47a9-8294-3a8f9c5ed3da" /># 4. Bonds
+# 4. Bonds
 
 [Back to contents](README.md)
 
@@ -71,8 +71,8 @@ $$D(t)P$$, where D(t) is the discount factor, for example for instantaneous rate
 
 ## Spreadsheet
 
-[03-Immunisation.xlsx](spreadsheets/03-Immunisation.xlsx):
+[04-Bonds.xlsx](spreadsheets/04-Bonds.xlsx):
 
-This excel file calculates for both +ve and -ve cashflows: NPV, duration and convexity - shown by the last three yellow tables. 
+This excel file calculates the fair price of a bond.
 
-Inputting: r in cell B2, Liabilities in column D and the liabilities t in column E, Assets in column H and the assets t in column I. All the blue tables.
+Inputting: coupon rate in , n in , t in , face value in , 
