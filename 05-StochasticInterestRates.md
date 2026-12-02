@@ -4,7 +4,14 @@
 
 ## Summary
 
-**Bonds**
+**Hedging against uncertain i/r**
+
+Forward rate agreement: contract signed between a bank and a counter party
+
+- at time $t_1$ counterparty deposits £P in the bank
+- at time $t_2$ bank pays counterparty £P(1+R), Where $R=r(t_2-t_1)$, r is the annualised rate
+
+For the bank to hedge this position, they take a loan of the size $£PD(t_1) to be paid at $t_1$ which they deposit in a bank until t_2. At time $t_1$, the loan is the same as the counterparty pays to the bank. The loan that was deposited, now at $t_2$ is equal to $\frac{£PD(t_1)}{D(t_2)}$
 
 
 ## My example
