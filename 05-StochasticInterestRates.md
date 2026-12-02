@@ -11,7 +11,18 @@ Forward rate agreement: contract signed between a bank and a counter party
 - at time $t_1$ counterparty deposits £P in the bank
 - at time $t_2$ bank pays counterparty £P(1+R), Where $R=r(t_2-t_1)$, r is the annualised rate
 
-For the bank to hedge this position, they take a loan of the size $£PD(t_1) to be paid at $t_1$ which they deposit in a bank until t_2. At time $t_1$, the loan is the same as the counterparty pays to the bank. The loan that was deposited, now at $t_2$ is equal to $\frac{£PD(t_1)}{D(t_2)}$
+For the bank to hedge this position, they take a loan of the size $£PD(t_1) to be paid at $t_1$ which they deposit in a bank until t_2. At time $t_1$, the loan is the same as the counterparty pays to the bank. The loan that was deposited, now at $t_2$ is equal to $\frac{£PD(t_1)}{D(t_2)}$. This is the amount paid to the counterparty. 
+
+We can express this in terms of a rate. Let $\frac{£PD(t_1)}{D(t_2)}=£P(1+r(t_2-t_1))$, we can rearrange to get r. This is the annualised interest rate. 
+
+We can then draw the conclusion that the forward rate from $t_1$ to $t_2$ is the same equation as r. This is the hedged rate the bank can give the counterparty.
+
+**Stochastic i/r**
+
+Stochastic i/r is when we model the randomness of i/r, treating r as a random variable.
+
+Using instantaneous rates, we can model the r as a normal random variable, introducing randomness: $r_{t_1,t_{1+ \Delta T}} \sim N( \mu, \sigma^2)$
+
 
 
 ## My example
