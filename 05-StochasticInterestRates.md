@@ -23,7 +23,16 @@ Stochastic i/r is when we model the randomness of i/r, treating r as a random va
 
 Using instantaneous rates, we can model the r as a normal random variable, introducing randomness: $r_{t_1,t_{1+ \Delta T}} \sim N( \mu, \sigma^2)$
 
+Then if we placed £P in a deposit at $t_1$, then at $t_{1+ \Delta T}$ the value of the deposit will be $£P(e^{\Delta T (r_{t_1,t_{1+ \Delta T}})})$
 
+**Expectation of deposit value**
+
+The equation of the deposit value $£P(e^{\Delta T (r_{t_1,t_{1+ \Delta T}})})$, is a lognormal random variable where $Y= £P(e^{\Delta T (r_{t_1,t_{1+ \Delta T}})}), Y \sim N( \mu, \sigma^2)$
+
+Let $Z=e^q$, then the $E(z)=E(e^q) \geq e^{E(q)}$.
+
+This is proven by by Jensen's theorem, which states that for an arbitrary function f that is convex, $E(f(x)) \geq f(E(x))$. 
+Since $e^q$ is convex, this theorem holds. 
 
 ## My example
 
