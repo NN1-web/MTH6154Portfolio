@@ -36,34 +36,21 @@ Since $e^q$ is convex, this theorem holds.
 
 ## My example
 
-Imagine we are buying a coupon bond, the company signs a paper, with face value £650k in 3 years, with a coupon rate of 5% - being quarterly coupons n=4. 
-Calculate the fair price for this Bond.
+Imagine a company deposits £100k into a bank at time t=1/12 (1 month), with the agreement that the company will take out £100k(1+r) at time t=3/12 (3 mmonths).
+Determine the annual rate r given to the company by the bank, assuming that the deposit is hedged. Given $D(t_1)=1/1.2$ and $D(t_2)=1/1.1$
 
-We need to calculate the NPV of these cashflows:
+We have been given P=100k, t_1=1/12, t_2=3/12, $D(t_1)=1/1.2$, $D(t_2)=1/1.1$
 
-- Coupon value at each payment, $C=(0.05/4)650k=8.125k$, since the bond has a face value of 3 years and the coupon is paid quarterly, there are $3*4=12$ coupons paid all together
-- The last cashflow is £650k paid in t=3
+We use the formula above to get: 
 
-$\therefore$ the NPV of these cashflows are:
+$$\frac{£100(1/1.2)}{(1/1.1)}=£100(1+r(3/12-1/12))$$
 
-$$NPV=\displaystyle\sum_{i=1}^{12}e^{-ri/4}8.125+e^{-r3}650$$
-
-lets take r=2%:
-
-$\therefore$ the fair price $\approx£706.54k$
-
+with some rearrangement: $$(\frac{(1/1.2)}{(1/1.1)}-1) \frac{12}{2}=r$$
 ## Solved exercises
 
-### Exercise 4.1 (from Exercise Sheet 4)
+### Exercise 5.1 (from Exercise Sheet 5)
 
-1) Face value = £200k, c=6% - therefore the sum of yearly coupons will be - $0.06*200k=12k$,
-since they are paid semi-annually, the coupon paid every six months is equal to $12k/2=6k$
-
-Since it is a 3-year bond, they pay two coupons each year and then in the last year they pay the face value plus the last coupon.
-
-$\therefore$ the cashflows are as followed: (6k, 6k, 6k, 6k, 6k, 206k), each interval being 6M. 
-
-redeemable at par = £200k, if redeemed at its 3 year date.
+1)a) the instantaneous rate = $e^{(-rt) \Delta T}??? revisit 
 
 ### Exercise 4.3 (from Exercise Sheet 4)
 
