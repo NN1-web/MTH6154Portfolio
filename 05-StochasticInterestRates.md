@@ -39,18 +39,23 @@ Since $e^q$ is convex, this theorem holds.
 Imagine a company deposits £100k into a bank at time t=1/12 (1 month), with the agreement that the company will take out £100k(1+r) at time t=3/12 (3 mmonths).
 Determine the annual rate r given to the company by the bank, assuming that the deposit is hedged. Given $D(t_1)=1/1.2$ and $D(t_2)=1/1.1$
 
-We have been given P=100k, t_1=1/12, t_2=3/12, $D(t_1)=1/1.2$, $D(t_2)=1/1.1$
+We have been given P=100k, t_1=1/12, t_2=3/12, $D(t_1)=1/1.1$, $D(t_2)=1/1.2$
 
 We use the formula above to get: 
 
-$$\frac{£100(1/1.2)}{(1/1.1)}=£100(1+r(3/12-1/12))$$
+$$\frac{£100(1/1. 1)}{(1/1.2)}=£100(1+r(3/12-1/12))$$
 
-with some rearrangement: $$(\frac{(1/1.2)}{(1/1.1)}-1) \frac{12}{2}=r$$
+with some rearrangement: $$(\frac{(1/1.1)}{(1/1.2)}-1) \frac{12}{2}=r$$
+
+$$\therefore r \approx 0.5455$$
+
+
 ## Solved exercises
 
 ### Exercise 5.1 (from Exercise Sheet 5)
 
-1)a) the instantaneous rate = $e^{(-rt) \Delta T}??? revisit 
+1)a) the instantaneous rate = $e^{(rt)}$, since the t= 1 year and r = 0.03% with prob 0.3, in one years time we would have $£Pe^{0.03*1}$
+
 
 ### Exercise 4.3 (from Exercise Sheet 4)
 
