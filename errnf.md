@@ -1,38 +1,45 @@
-# 5. Stochastic interest rates
+# 5.Equities and derivatives
 
 [Back to contents](README.md)
 
 ## Summary
 
-**Hedging against uncertain i/r**
+**Lognormal**
 
-Forward rate agreement: contract signed between a bank and a counter party
+Expectation of a lognormal random variable is:
 
-- at time $t_1$ counterparty deposits £P in the bank
-- at time $t_2$ bank pays counterparty £P(1+R), Where $R=r(t_2-t_1)$, r is the annualised rate
+$$E(x)=e^{\mu+\frac{\sigma^2}{2}}$$ 
 
-For the bank to hedge this position, they take a loan of the size $£PD(t_1) to be paid at $t_1$ which they deposit in a bank until t_2. At time $t_1$, the loan is the same as the counterparty pays to the bank. The loan that was deposited, now at $t_2$ is equal to $\frac{£PD(t_1)}{D(t_2)}$. This is the amount paid to the counterparty. 
+If $x\sim N(\mu, \sigma^2)$, $e^x\sim lognormal(\mu, \sigma^2)$.
 
-We can express this in terms of a rate. Let $\frac{£PD(t_1)}{D(t_2)}=£P(1+r(t_2-t_1))$, we can rearrange to get r. This is the annualised interest rate. 
+Through the use of this definition, $Var(x) = E(x^2)-E(x)^2$ we discover that the Variance of a lognormal random variable is:
 
-We can then draw the conclusion that the forward rate from $t_1$ to $t_2$ is the same equation as r. This is the hedged rate the bank can give the counterparty.
+$$Var(x)= e^{2\mu + \sigma^2}(e^{\sigma^2}-1)$$
 
-**Stochastic i/r**
+If $x\sim N(\mu, \sigma^2)$, $e^x\sim lognormal(\mu, \sigma^2)$. 
 
-Stochastic i/r is when we model the randomness of i/r, treating r as a random variable.
+The unis of the variance is $£^2$, using standard deviation gets rid of this square.
 
-Using instantaneous rates, we can model the r as a normal random variable, introducing randomness: $r_{t_1,t_{1+ \Delta T}} \sim N( \mu, \sigma^2)$
+**Rolling investment**
 
-Then if we placed £P in a deposit at $t_1$, then at $t_{1+ \Delta T}$ the value of the deposit will be $£P(e^{\Delta T (r_{t_1,t_{1+ \Delta T}})})$
+This is where the investment is reinvested in the deposit after a stated amount of time. For example, you could invest £40 in a 1 month rolling deposit, for 1 year, with the 1st month i/r being 2.3% - the later i/r modelled by $N(0.04, 0.005^2)$. This would mean that every month your deposit is reinvested, with the new i/r for that month, up to a year - 12 months. 
 
-**Expectation of deposit value**
+To model this three assumptions are made:
+1) Each new i/r are normal random variables
+2) Each new i/r are independant
+3) Each new i/r have same mean and variance
 
-The equation of the deposit value $£P(e^{\Delta T (r_{t_1,t_{1+ \Delta T}})})$, is a lognormal random variable where $Y= £P(e^{\Delta T (r_{t_1,t_{1+ \Delta T}})}), Y \sim N( \mu, \sigma^2)$
+Since we use instantaneous rates, calculations such as deposit value, mean and variance can be calculated using the sum of r independent normal random variables - using the same formulae as in week 5 notes. 
 
-Let $Z=e^q$, then the $E(z)=E(e^q) \geq e^{E(q)}$.
+**Variable income**
 
-This is proven by by Jensen's theorem, which states that for an arbitrary function f that is convex, $E(f(x)) \geq f(E(x))$. 
-Since $e^q$ is convex, this theorem holds. 
+We will model a price of a stock at time t as $S_t$, for simplicity we model t as discrete - discrete time stochastic processess.
+
+
+
+
+
+
 
 ## My example
 
