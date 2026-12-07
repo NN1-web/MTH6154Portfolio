@@ -70,8 +70,17 @@ $$0.3(1.03P)+0.7(0.035P)= 1.0335$$
 
 ### Exercise 5.2 (from Exercise Sheet 5)
 
+1)a) The expected rate, is the sum of each rate x each respective probability:
 
+$$0.3(0.03)=0.7(0.035)=0.0335$$
 
+1)b)  $$e^{0.3(0.03)=0.7(0.035)}=e^0.0335 \approx 1.03407$$
+
+1)c) This is the calculation done in the previous q, 1)a) simply without the value £P:
+
+$$0.3e^{0.03 * 1} + 0.7e^{0.035* 1} \approx 1.03407$$
+
+1)d) In general, this is not the case. In general, $$E(e^q) \neq e^{E(q)}$$. In fact, referring to the notes, Let $Z=e^q$, then the $E(z)=E(e^q) \geq e^{E(q)}$, as $e^q$ is a convex function. 
 
 ## Spreadsheet
 
