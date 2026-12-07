@@ -35,6 +35,17 @@ Since we use instantaneous rates, calculations such as deposit value, mean and v
 
 We will model a price of a stock at time t as $S_t$, for simplicity we model t as discrete - discrete time stochastic processess.
 
+If you want to by a stock in the future, you might be worried about the price going up. You can sign a contract with a bank, which basically fixes the price of the stock to K.
+
+A contract to buy N shares of stock, at time T, with the price of K is called a forward contract. $K=\frac {S_0}{D(T)}$ and is called the fair forward rate. This is a hedged price for the bank. 
+
+In the future, the price of stock S, can either go down or up. So you may end up paying more if the price goes down. The payoff of this forward is therefore:
+
+$$f(S_T)=S_T-K$$, this is the value of the forward contract when it expires. 
+
+**Options**
+
+
 
 
 
