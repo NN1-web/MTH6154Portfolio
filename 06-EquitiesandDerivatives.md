@@ -1,4 +1,4 @@
-# 5.Equities and derivatives
+# 6.Equities and derivatives
 
 [Back to contents](README.md)
 
