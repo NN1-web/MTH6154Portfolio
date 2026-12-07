@@ -84,8 +84,8 @@ $$0.3e^{0.03 * 1} + 0.7e^{0.035* 1} \approx 1.03407$$
 
 ## Spreadsheet
 
-[04-Bonds.xlsx](spreadsheets/04-Bonds.xlsx):
+[05-StochasticInterestRates.xlsx](spreadsheets/05-StochasticInterestRates.xlsx):
 
-This excel file calculates the fair price of a bond.
+This excel file calculates the hedged i/r the bank would offer a customer if they deposited P in a bank from $t_1$ to $t_2$, with differing r in E5. It also calculates what the value of the deposit will be at $t_2$ in D5.
 
-Inputting: coupon rate in A1, n in B1, face value in C1, t in D1, r in E1.
+Inputting: $r(t_1)$ in A1, $r(t_2)$ in B1, £P in C1, $t_1$ in D1, $t_2$ in E1.
