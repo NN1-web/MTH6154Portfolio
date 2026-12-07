@@ -54,16 +54,24 @@ $$\therefore r \approx 0.5455$$
 
 ### Exercise 5.1 (from Exercise Sheet 5)
 
-1)a) the instantaneous rate = $e^{(rt)}$, since the t= 1 year and r = 0.03% with prob 0.3, in one years time we would have $£Pe^{0.03*1}$
+1)a) the instantaneous rate = $e^{(rt)}$, since the t= 1 year and r = 0.03% with prob 0.3, in one years time we would have $£Pe^{0.03 * 1}$ with prob 0.3
+for the other rate, since the t= 1 year and r = 0.035% with prob 0.7, in one years time we would have $£Pe^{0.035* 1}$ with prob 0.7
+
+The expected value will be the sum of each outcome x each respective probability:
+
+$$0.3(£Pe^{0.03 * 1}) + 0.7(£Pe^{0.035* 1})$$
+
+1)b) spot rate formula is given as (1+R), since the t= 1 year and r = 0.03% with prob 0.3, in one years time we would have $£P(1+0.03)= £1.03P$ with prob 0.3
+for the other rate, since the t= 1 year and r = 0.035% with prob 0.7, in one years time we would have $£P(1+0.035)= £1.035P$ with prob 0.7
+
+Again, the expected value will be the sum of each outcome x each respective probability:
+
+$$0.3(1.03P)+0.7(0.035P)= 1.0335$$
+
+### Exercise 5.2 (from Exercise Sheet 5)
 
 
-### Exercise 4.3 (from Exercise Sheet 4)
 
-3) The connection between the discount factor and zero-coupon bonds, is the pricing of these bonds. Let’s say the face value of the bond is £P, the i/r is r, and t is time.
-
-The price of the bond is equal to the NPV of the bond, which is:
-
-$$D(t)P$$, where D(t) is the discount factor, for example for instantaneous rates, $D(t)=e^{-rt}$
 
 ## Spreadsheet
 
