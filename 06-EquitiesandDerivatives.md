@@ -132,8 +132,8 @@ $$\therefore  r\approx 0.076214$$
 
 ## Spreadsheet
 
-[05-StochasticInterestRates.xlsx](spreadsheets/05-StochasticInterestRates.xlsx):
+[06-EquitiesandDerivatives.xlsx](spreadsheets/06-EquitiesandDerivatives.xlsx):
 
-This excel file calculates the hedged i/r the bank would offer a customer if they deposited P in a bank from $t_1$ to $t_2$, with differing r in E5. It also calculates what the value of the deposit will be at $t_2$ in D5.
+This excel file calculates the fair price of a forward contract, the forward rate K per stock, and then the price KxN. It also calculates the contract value at expiry with a given $S_T$. It calculates these with both continuously and annually compounded r. 
 
-Inputting: $r(t_1)$ in A1, $r(t_2)$ in B1, £P in C1, $t_1$ in D1, $t_2$ in E1.
+Inputting: $S_0$ in A2, $r$ in B2, T in C2, $N$ in D2, $S_T$ in E2.
