@@ -18,6 +18,15 @@ module MTH6154 Financial Mathematics I.
 | 10 | Multi-period binomial model | | |
 | 11 | Black–Scholes | | |
 
+**Key:**
+i/r = interest rates
+
++ve = positive
+
+-ve = negative 
+
+w/ = with
+
 ## AI use
 
 Write here what, if anything, you used AI tools for (e.g. "asked Copilot why
