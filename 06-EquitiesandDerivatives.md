@@ -18,7 +18,7 @@ $$Var(x)= e^{2\mu + \sigma^2}(e^{\sigma^2}-1)$$
 
 If $x\sim N(\mu, \sigma^2)$, $e^x\sim lognormal(\mu, \sigma^2)$. 
 
-The unis of the variance is $£^2$, using standard deviation gets rid of this square.
+The units of the variance is $£^2$, using standard deviation gets rid of this square.
 
 **Rolling investment**
 
