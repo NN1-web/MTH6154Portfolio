@@ -9,9 +9,11 @@ Lets say, that you will take out a deposit you've kept in the bank for 10 years.
 For example, you take out a deposit of £650, its been in the bank for 5 years and with a continuously compounded rate of 2%.
 We can write out the formula, with £P*=£650, r=0.02, t=5.
 
-$£650=e^{0.02(5)}£P$ we rearrange this to get, $ £P =\frac {$650} {e^{0.02 (5)}} \approx 588.144$
+$£650=e^{0.02(5)}£P$ we rearrange this to get, 
 
-Because of the different rates and ways of calculating rates, this division of the rate, in the example it was $e^{-0.02*5}$, is generalised and called the discount factor - $D(t)$.
+$£P = \frac {650} {e^{0.02(5)}} \approx 588.144$
+
+Because of the different rates and ways of calculating rates, this division of the rate, in the example it was $e^{-0.02(5)}$, is generalised and called the discount factor - $D(t)$.
 Officially, the discount factor at time t is the present value if £1 - therefore, the present value of £P at time t is $£P*D(t)$.
 
 #Net Present value
