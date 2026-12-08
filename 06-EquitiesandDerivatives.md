@@ -102,35 +102,33 @@ Which means, using this forward contract - Microsoft has made a loss of -£210,1
 
 ## Solved exercises
 
-### Exercise 5.1 (from Exercise Sheet 5)
+### Exercise 6.1 (from Exercise Sheet 6)
 
-1)a) the instantaneous rate = $e^{(rt)}$, since the t= 1 year and r = 0.03% with prob 0.3, in one years time we would have $£Pe^{0.03 * 1}$ with prob 0.3
-for the other rate, since the t= 1 year and r = 0.035% with prob 0.7, in one years time we would have $£Pe^{0.035* 1}$ with prob 0.7
+1)a) A contract to buy N shares of stock, at time T, with the price of K is called a forward contract. $K=\frac {S_0}{D(T)}$ and is called the fair forward rate. This is a hedged price for the bank. 
 
-The expected value will be the sum of each outcome x each respective probability:
+1)b) This is the same as a forward rate, but you can buy/sell the asset at price K at time T optionally. As in, if the price is less in the future we can choose not to use this option and buy it at its market price. Option to buy - call options, Option to sell - put option. A call/put option that you can only buy/sell at expiry - European option.
 
-$$0.3(£Pe^{0.03 * 1}) + 0.7(£Pe^{0.035* 1})$$
+1)c) An option you can buy at any time, $t<T$ - American option. Hence, you can use the option earlier and early excersize.
 
-1)b) spot rate formula is given as (1+R), since the t= 1 year and r = 0.03% with prob 0.3, in one years time we would have $£P(1+0.03)= £1.03P$ with prob 0.3
-for the other rate, since the t= 1 year and r = 0.035% with prob 0.7, in one years time we would have $£P(1+0.035)= £1.035P$ with prob 0.7
+### Exercise 6.3 (from Exercise Sheet 6)
 
-Again, the expected value will be the sum of each outcome x each respective probability:
+3) Using the equation above for call-put parity,  $C-P= S_0-D(T)K$, if the i/r is continuously compounded then $D(T)=e^{-rT}$, and thus the whole expression is:
 
-$$0.3(1.03P)+0.7(0.035P)= 1.0335$$
+$$C-P= S_0-e^{-rT}K$$
 
-### Exercise 5.2 (from Exercise Sheet 5)
+Where $F_T$ is the forward rate price at t = T, $S_0$ is the stock price and K is the call/put option price. 
 
-1)a) The expected rate, is the sum of each rate x each respective probability:
+### Exercise 6.4 (from Exercise Sheet 6)
 
-$$0.3(0.03)=0.7(0.035)=0.0335$$
+4) Using the equation above, $C-P= S_0-e^{-rT}K$. We have that C=12.5, P=14.5, $S_0=12$, T=10 and K=30 - plug these numbers in the equation:
 
-1)b)  $$e^{0.3(0.03)=0.7(0.035)}=e^0.0335 \approx 1.03407$$
+$$12.5-14.5=12-(e^{-r10})30$$
 
-1)c) This is the calculation done in the previous q, 1)a) simply without the value £P:
+$$(e^{-r10})30=14, e^{-r10}=\frac {7}{15}$$
 
-$$0.3e^{0.03 * 1} + 0.7e^{0.035* 1} \approx 1.03407$$
+$$ln(\frac{7}{15})=-r10, ln(\frac{7}{15})/-10=r$$
 
-1)d) In general, this is not the case. In general, $$E(e^q) \neq e^{E(q)}$$. In fact, referring to the notes, Let $Z=e^q$, then the $E(z)=E(e^q) \geq e^{E(q)}$, as $e^q$ is a convex function. 
+$$\therefore  r\approx 0.076214$$
 
 ## Spreadsheet
 
