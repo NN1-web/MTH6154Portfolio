@@ -11,7 +11,7 @@ Forward rate agreement: contract signed between a bank and a counter party
 - at time $t_1$ counterparty deposits £P in the bank
 - at time $t_2$ bank pays counterparty £P(1+R), Where $R=r(t_2-t_1)$, r is the annualised rate
 
-For the bank to hedge this position, they take a loan of the size $£PD(t_1) to be paid at $t_1$ which they deposit in a bank until t_2. At time $t_1$, the loan is the same as the counterparty pays to the bank. The loan that was deposited, now at $t_2$ is equal to $\frac{£PD(t_1)}{D(t_2)}$. This is the amount paid to the counterparty. 
+For the bank to hedge this position, they take a loan of the size $£PD(t_1)$ to be paid at $t_1$ which they deposit in a bank until $t_2$. At time $t_1$, the loan is the same as the counterparty pays to the bank. The loan that was deposited, now at $t_2$ is equal to $\frac{£PD(t_1)}{D(t_2)}$. This is the amount paid to the counterparty. 
 
 We can express this in terms of a rate. Let $\frac{£PD(t_1)}{D(t_2)}=£P(1+r(t_2-t_1))$, we can rearrange to get r. This is the annualised interest rate. 
 
@@ -39,7 +39,7 @@ Since $e^q$ is convex, this theorem holds.
 Imagine a company deposits £100k into a bank at time t=1/12 (1 month), with the agreement that the company will take out £100k(1+r) at time t=3/12 (3 mmonths).
 Determine the annual rate r given to the company by the bank, assuming that the deposit is hedged. Given $D(t_1)=1/1.2$ and $D(t_2)=1/1.1$
 
-We have been given P=100k, t_1=1/12, t_2=3/12, $D(t_1)=1/1.1$, $D(t_2)=1/1.2$
+We have been given P=100k, $t_1=1/12$, $t_2=3/12$, $D(t_1)=1/1.1$, $D(t_2)=1/1.2$
 
 We use the formula above to get: 
 
