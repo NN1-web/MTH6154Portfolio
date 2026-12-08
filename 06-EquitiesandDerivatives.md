@@ -45,28 +45,60 @@ $$f(S_T)=S_T-K$$, this is the value of the forward contract when it expires.
 
 **Options**
 
+This is the same as a forward rate, but you can buy/sell the asset at price K at time T optionally. As in, if the price is less in the future we can choose not to use this option and buy it at its market price.
 
+With the forward contract, there is something to lose, however with the option there is nothing to lose - therefore a premium has to be paid when purchasing an option. Finding a fair premium price requires more calculations. 
 
+Option to buy - call options, Option to sell - put option.
 
+A call/put option that you can only buy/sell at expiry - European option.
 
+An option you can buy at any time, $t<T$ - American option.
 
+**Payoff of options**
 
+For a call option, if the $S_T>K$ then the payoff is S-k, if $S<K$ the payoff is 0. This is a hockey stick function and can be written as $(S-K)^+$.
+
+Using similar logic for a put option, the payoff function is $(K-S)^+$.
+
+**Call-put parity**
+
+This can help us price call and put options.
+
+For this theorem, you subtract the price of a put options - P, from the price of a call options - C, to get:
+
+Value of call - value of put on expiration = Value of (equivalent) forward today + $£(F_T-K)$ today
+
+$$C-P=0+D(T)(F_T-K)$$
+
+$$\therefore  C-P= S_0-D(T)K$$
+
+Where $F_T$ is the forward rate price at t = T, where $F_T=\frac {S_0}{D(T)}$ and K is the call/put option price. 
+
+**American options**
+
+It is never optimal to early exercise an American call option. This is proven by comparing the value of an early exercised call options with the value of a call option at expiry. We see that the value at expiry is larger than at early exercise. 
+We assume no dividends and i/r are +ve for this proof.
 
 ## My example
 
-Imagine a company deposits £100k into a bank at time t=1/12 (1 month), with the agreement that the company will take out £100k(1+r) at time t=3/12 (3 mmonths).
-Determine the annual rate r given to the company by the bank, assuming that the deposit is hedged. Given $D(t_1)=1/1.2$ and $D(t_2)=1/1.1$
+Imagine Microsoft wants to buy 3000kg of copper at £250 per kg in 6 months time, ahead of their big release. They phone a bank to get a forward contract. D(T)=0.859
 
-We have been given P=100k, t_1=1/12, t_2=3/12, $D(t_1)=1/1.1$, $D(t_2)=1/1.2$
+What is the price of the forward contract the bank offers Microsoft? If the price of the stock after 6 months is £221 per kg, what is the value at expiry?
 
-We use the formula above to get: 
+For this question, we use the formula above:
 
-$$\frac{£100(1/1. 1)}{(1/1.2)}=£100(1+r(3/12-1/12))$$
+$$K=\frac {250}{0.859}\approx 291.0361$$
 
-with some rearrangement: $$(\frac{(1/1.1)}{(1/1.2)}-1) \frac{12}{2}=r$$
+$$291.0361 x 3000=£873,108.2654$$
 
-$$\therefore r \approx 0.5455$$
+This is the forward contract price offered to Microsoft. 
 
+At t=1/2, the forward contract value is:
+
+$$(221*3000)-873,108.2654=—210,108.2654$$
+
+Which means, using this forward contract - Microsoft has made a loss of -£210,108.2654
 
 ## Solved exercises
 
