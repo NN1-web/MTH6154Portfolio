@@ -75,4 +75,4 @@ $$D(t)P$$, where D(t) is the discount factor, for example for instantaneous rate
 
 This excel file calculates the fair price of a bond.
 
-Inputting: coupon rate in A1, n in B1, face value in C1, t in D1, r in E1.
+Inputting: coupon rate in A2, n in B2, face value in C2, t in D2, r in E2.
