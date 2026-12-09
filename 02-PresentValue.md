@@ -16,7 +16,7 @@ $£P = \frac {650} {e^{0.02(5)}} \approx 588.144$
 Because of the different rates and ways of calculating rates, this division of the rate, in the example it was $e^{-0.02(5)}$, is generalised and called the discount factor - $D(t)$.
 Officially, the discount factor at time t is the present value if £1 - therefore, the present value of £P at time t is $£P*D(t)$.
 
-#Net Present value
+**Net Present value**
 
 If we have many cashflows happening at different times, then the net present value is the sum of the cashflows present values.
 For example with cashflows $C_{1},C_{2}$ at times $t_{1},t_{2}$ respectively, the net present value is = $C_{1}*D(t_{1}) + C_{2}*D(t_{2})$.
@@ -27,7 +27,7 @@ So far we have assumed that i/r stay the same throughout the cashflows, however 
 
 If i/r decreases, then the NPV increases as the return on investment is less, vise versa for if the i/r increases. This uncertainty is classified as market risk. 
 
-#Internal rate of return
+**Internal rate of return**
 
 In order to check whether or not our investments were good or not, we use this formula to check the annualised rate of return, $r=\frac{p_{1}-p_{0}}{p_{0}*t}$
 If $r\leq$ rate given for you deposit - then it is a bad investment. If $r\geq$ rate given for you deposit - then it is a good investment. 
