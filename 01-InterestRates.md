@@ -4,15 +4,6 @@
 
 ## Summary
 
-**Topics covered this week include:** 
-- Base rate
-- SONIA/Instantaneous rate
-- Compounding rate
-- Yield curve
-- Annual percentage rate
-- Continuously compounded interest rates
-- Real rate
-
 **Base Rate**
 
 Central Banks set a Base interest rate - this is the rate for overnight deposits. This base rate is intended only for certain institutions. The return on deposits are annualised, and this is referred to as the annualised return, $R=rt$. Annualised interest rates are therefore $r=R/t$.
