@@ -85,7 +85,7 @@ $$x\approx0.868517 or x\approx-1.53518$$
 
 $$then, \frac{1}{(1+r)^2}=0.868517 or =—1.53518$$
 
-$$\therefore r=0.0730275$$ as sort of -ve undefined in this course.
+$$\therefore r=0.0730275$$ as sqrt of -ve undefined in this course.
 
 IRR=0.0730275 or 7.303%
 
