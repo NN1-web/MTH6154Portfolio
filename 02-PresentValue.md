@@ -89,7 +89,7 @@ $$\therefore r=0.0730275$$ as sqrt of -ve undefined in this course.
 
 IRR=0.0730275 or 7.303%
 
-###Exercise 2.2 (from Exercise sheet 2)
+### Exercise 2.2 (from Exercise sheet 2)
 
 2) using the NPV formula in the notes above,
 
