@@ -11,7 +11,7 @@ module MTH6154 Financial Mathematics I.
 | 2 | Present value | [notes](02-PresentValue.md) | [xlsx](spreadsheets/02-PresentValue.xlsx) |
 | 3 | Immunisation | [notes](03-Immunisation.md) | [xlxs](spreadsheets/03-Immunisation.xlsx) |
 | 4 | Bonds | [notes](04-Bonds.md)  |[xlxs](spreadsheets/04-Bonds.xlsx) |
-| 5 | Stochastic interest rates | [notes](05-StochasticInterestRates.md) | [xlxs](spreadsheets/05-StochasticInterestRates.xlxs) |
+| 5 | Stochastic interest rates | [notes](05-StochasticInterestRates.md) | [xlxs](spreadsheets/05-StochasticInterestRates.xlsx) |
 | 6 | Equities and derivatives | [notes](06-EquitiesandDerivatives.md) | [xlxs](spreadsheets/06-EquitiesandDerivatives.xlsx) |
 | 8 | The arbitrage theorem | | |
 | 9 | One-period binomial model | | |
