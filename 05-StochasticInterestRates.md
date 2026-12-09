@@ -88,4 +88,4 @@ $$0.3e^{0.03 * 1} + 0.7e^{0.035* 1} \approx 1.03407$$
 
 This excel file calculates the hedged i/r the bank would offer a customer if they deposited P in a bank from $t_1$ to $t_2$, with differing r in E5. It also calculates what the value of the deposit will be at $t_2$ in D5.
 
-Inputting: $r(t_1)$ in A1, $r(t_2)$ in B1, £P in C1, $t_1$ in D1, $t_2$ in E1.
+Inputting: $r(t_1)$ in A2, $r(t_2)$ in B2, £P in C2, $t_1$ in D2, $t_2$ in E2.
